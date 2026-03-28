@@ -1,0 +1,14 @@
+# PISONET Server Requirements
+# Install with: pip3 install -r requirements.txt
+
+Flask==2.3.3
+Flask-CORS==4.0.0
+python-dotenv==1.0.0
+
+# Optional: For Orange Pi GPIO control
+# Uncomment when running on actual Orange Pi hardware
+# RPi.GPIO==0.7.0
+
+# Optional: For enhanced logging and monitoring
+# gunicorn==21.2.0
+# python-json-logger==2.0.7
